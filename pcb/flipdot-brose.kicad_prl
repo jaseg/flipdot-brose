@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 17,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
@@ -14,7 +14,7 @@
       "shapes": 1.0,
       "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.6
+      "zones": 0.30000001192092896
     },
     "prototype_zone_fills": false,
     "selection_filter": {
@@ -26,7 +26,7 @@
       "lockedItems": false,
       "otherItems": false,
       "pads": false,
-      "text": false,
+      "text": true,
       "tracks": true,
       "vias": true,
       "zones": false
@@ -54,7 +54,7 @@
       "subgrids",
       "via_stitching"
     ],
-    "visible_layers": "00000000_00000000_00000002_aaaaaaff",
+    "visible_layers": "00000000_00000000_00000002_aaaaa8ff",
     "zone_display_mode": 0
   },
   "git": {
