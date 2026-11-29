@@ -869,6 +869,7 @@
     "net_colors": {},
     "netclass_assignments": {
       "+24V": [
+        "24V",
         "power"
       ],
       "+3.3V": [
@@ -1230,7 +1231,7 @@
         "uuid": "7be66d31-46ce-496f-9b6c-8054efe826d0"
       }
     ],
-    "used_designators": "#PWR1-4,#PWR103,#PWR107,#PWR109-114,#PWR119-123,#PWR126,#PWR131-176,#SYM1-6,C4-23,C101-108,D1,D3-6,F4-7,H1-4,J3-6,Q1,R12-30,U1-4,U17-28",
+    "used_designators": "#PWR1-4,#PWR103,#PWR107-114,#PWR119-123,#PWR126-127,#PWR131-176,#SYM1-6,C4-23,C101-108,D1,D3-6,F4-7,H1-4,J3-6,Q1,R12-30,U1-4,U17-28",
     "variants": []
   },
   "sheets": [
