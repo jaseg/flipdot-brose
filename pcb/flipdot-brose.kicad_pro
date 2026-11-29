@@ -231,6 +231,24 @@
             "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
             "items": [
               {
+                "value": "15fd1ab4-512e-4863-9ddd-4c58e8319d74"
+              },
+              {
+                "value": "bf068e35-e5d1-4679-bdad-e51ba3addd8f"
+              }
+            ],
+            "marker_type": "MT_DRC",
+            "position": {
+              "x_nm": "199905000",
+              "y_nm": "55955000"
+            }
+          }
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "items": [
+              {
                 "value": "a37c0116-bb0c-4e63-89de-5704cf0ae3d9"
               },
               {
@@ -802,7 +820,9 @@
   "libraries": {
     "pinned_design_block_libs": [],
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "symbols"
+    ]
   },
   "meta": {
     "filename": "flipdot-brose.kicad_pro",
@@ -849,7 +869,6 @@
     "net_colors": {},
     "netclass_assignments": {
       "+24V": [
-        "24V",
         "power"
       ],
       "+3.3V": [
@@ -890,6 +909,9 @@
         "power"
       ],
       "Net-(D3-A)": [
+        "power"
+      ],
+      "Net-(U4-VO)": [
         "power"
       ],
       "ROW1-RESET": [
@@ -998,6 +1020,10 @@
         "power"
       ],
       "VCC-FP2800": [
+        "power"
+      ],
+      "VS": [
+        "24V",
         "power"
       ],
       "unconnected-(U5-O6-Pad13)": [
@@ -1204,7 +1230,7 @@
         "uuid": "7be66d31-46ce-496f-9b6c-8054efe826d0"
       }
     ],
-    "used_designators": "#PWR103,#PWR107,#PWR109-114,#PWR119-123,#PWR126,#PWR131-176,#SYM1-6,C4-22,C101-108,D1,D3-6,F4-7,H1-4,J3-6,Q1,R12-30,U1-4,U17-28",
+    "used_designators": "#PWR1-4,#PWR103,#PWR107,#PWR109-114,#PWR119-123,#PWR126,#PWR131-176,#SYM1-6,C4-23,C101-108,D1,D3-6,F4-7,H1-4,J3-6,Q1,R12-30,U1-4,U17-28",
     "variants": []
   },
   "sheets": [
