@@ -830,7 +830,20 @@
     "net_colors": {},
     "netclass_assignments": {
       "+24V": [
-        "24V"
+        "24V",
+        "power"
+      ],
+      "+3.3V": [
+        "power"
+      ],
+      "+5V": [
+        "power"
+      ],
+      "/24V_IN": [
+        "power"
+      ],
+      "/5V_IN": [
+        "power"
       ],
       "A0": [
         "24V"
@@ -851,7 +864,14 @@
         "24V"
       ],
       "GND": [
-        "24V"
+        "24V",
+        "power"
+      ],
+      "Net-(D2-A)": [
+        "power"
+      ],
+      "Net-(D3-A)": [
+        "power"
       ],
       "ROW1-RESET": [
         "24V"
@@ -948,6 +968,18 @@
       ],
       "ROW9-SET": [
         "24V"
+      ],
+      "RS485_A": [
+        "power"
+      ],
+      "RS485_B": [
+        "power"
+      ],
+      "VCC-ESP32": [
+        "power"
+      ],
+      "VCC-FP2800": [
+        "power"
       ],
       "unconnected-(U5-O6-Pad13)": [
         "24V"
