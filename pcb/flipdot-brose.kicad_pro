@@ -187,8 +187,27 @@
             ],
             "marker_type": "MT_DRC",
             "position": {
-              "x_nm": "186290000",
-              "y_nm": "61450000"
+              "x_nm": "192840000",
+              "y_nm": "63020000"
+            }
+          }
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_STARVED_THERMAL",
+            "items": [
+              {
+                "value": "d5803c5c-74e3-4f3b-a462-76e8b0d8ab7a"
+              },
+              {
+                "value": "88eace12-0e1d-4356-83fe-9e21d8affb19"
+              }
+            ],
+            "layer": "BL_F_Cu",
+            "marker_type": "MT_DRC",
+            "position": {
+              "x_nm": "206120000",
+              "y_nm": "125747500"
             }
           }
         },
@@ -220,8 +239,8 @@
             ],
             "marker_type": "MT_DRC",
             "position": {
-              "x_nm": "190980990",
-              "y_nm": "62386445"
+              "x_nm": "185905000",
+              "y_nm": "66115000"
             }
           }
         },
