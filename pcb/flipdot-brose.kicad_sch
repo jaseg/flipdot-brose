@@ -7829,6 +7829,12 @@
 		(uuid "0acb785c-8719-4da5-92ac-e04b13cb5558")
 	)
 	(junction
+		(at 220.98 300.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0bff3501-e63e-49a3-b51f-e869f6937abd")
+	)
+	(junction
 		(at 247.65 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8465,6 +8471,16 @@
 			(type default)
 		)
 		(uuid "0784124b-ea8a-47c7-b6f7-fbc9198f7570")
+	)
+	(wire
+		(pts
+			(xy 220.98 307.34) (xy 220.98 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08267741-73c6-405b-9042-e9c830d2c747")
 	)
 	(wire
 		(pts
@@ -10238,6 +10254,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 314.96) (xy 220.98 316.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70201041-3e21-4c11-a33f-4e7da90a4a69")
+	)
+	(wire
+		(pts
 			(xy 247.65 109.22) (xy 247.65 111.76)
 		)
 		(stroke
@@ -10405,6 +10431,16 @@
 			(type default)
 		)
 		(uuid "7936bb88-38c7-47ef-94a4-6f8bcc6802e2")
+	)
+	(wire
+		(pts
+			(xy 220.98 300.99) (xy 231.14 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "796272bb-1150-4fc2-9927-befd5b97c557")
 	)
 	(wire
 		(pts
@@ -11148,7 +11184,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 300.99) (xy 191.77 300.99)
+			(xy 191.77 300.99) (xy 220.98 300.99)
 		)
 		(stroke
 			(width 0)
@@ -13017,7 +13053,7 @@
 		(uuid "0e0fc236-be3a-4941-bc7d-0adca4f38ff3")
 	)
 	(label "RS485_DE"
-		(at 213.36 300.99 180)
+		(at 231.14 300.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21640,6 +21676,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 220.98 316.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24d46146-7927-4d2e-bdc3-dfa6d5bb9f96")
+		(property "Reference" "#PWR0164"
+			(at 220.98 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 221.107 320.6242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 220.98 316.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3834ec0a-61ff-4a86-b9f6-1e406e1b51a9")
+		)
+		(instances
+			(project "flipdot-brose"
+				(path "/7be66d31-46ce-496f-9b6c-8054efe826d0"
+					(reference "#PWR0164")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 499.11 218.44 270)
 		(unit 1)
@@ -27599,6 +27711,97 @@
 			(project "flipdot-brose"
 				(path "/7be66d31-46ce-496f-9b6c-8054efe826d0"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 220.98 311.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6f418ff-5b65-4577-9403-a28bccef0ffe")
+		(property "Reference" "R20"
+			(at 222.758 309.9816 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 222.758 312.293 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 219.202 311.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 220.98 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 220.98 311.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 220.98 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1da847df-b4bf-4e76-b950-b0b9204d18c9")
+		)
+		(pin "2"
+			(uuid "c686f885-d525-441b-86d5-d972039e6425")
+		)
+		(instances
+			(project "flipdot-brose"
+				(path "/7be66d31-46ce-496f-9b6c-8054efe826d0"
+					(reference "R20")
 					(unit 1)
 				)
 			)
