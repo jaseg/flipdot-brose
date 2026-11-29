@@ -238,9 +238,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dbeedf1")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dbeedf1")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -719,9 +719,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*7.5x11.6mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc16b9a")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc16b9a")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1220,9 +1220,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dbf1e75")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dbf1e75")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1701,9 +1701,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*7.5x11.6mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc022f7")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc022f7")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2202,9 +2202,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc0f2d2")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc0f2d2")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2683,9 +2683,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc02301")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc02301")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3164,9 +3164,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOP*7.0x12.5mm*P1.27mm* SSOP*4.4x6.5mm*P0.65mm* SOIC*7.5x11.6mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc12340")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc12340")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3665,9 +3665,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc02315")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc02315")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4146,9 +4146,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOP*7.0x12.5mm*P1.27mm* SSOP*4.4x6.5mm*P0.65mm* SOIC*7.5x11.6mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc107f4")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc107f4")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4647,9 +4647,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*7.5x11.6mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dbe6b92")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dbe6b92")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5148,9 +5148,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*7.5x11.6mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dbf1e6b")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dbf1e6b")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6657,9 +6657,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc23369")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc23369")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6832,9 +6832,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc23499")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc23499")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7007,9 +7007,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc231a6")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc231a6")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7182,9 +7182,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc23022")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc23022")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7357,9 +7357,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc235d4")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc235d4")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7532,9 +7532,9 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm* SOIC*5.3x10.2mm*P1.27mm* SOIC*7.5x10.3mm*P1.27mm*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc16ba4")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc16ba4")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8013,9 +8013,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc22ed8")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc22ed8")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8188,9 +8188,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc2232b")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc2232b")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8363,9 +8363,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/00000000-0000-0000-0000-00005dc229d6")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dc229d6")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9498,9 +9498,9 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/00000000-0000-0000-0000-00005dce676e")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/00000000-0000-0000-0000-00005dce676e")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9803,9 +9803,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/54710712-9e0b-40cc-b171-3e02ebfb8622")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/54710712-9e0b-40cc-b171-3e02ebfb8622")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10017,9 +10017,9 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/9689d8da-d7a3-4eb9-b6a8-3f7a86c628fa")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/9689d8da-d7a3-4eb9-b6a8-3f7a86c628fa")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12558,9 +12558,9 @@
 			)
 		)
 		(property ki_fp_filters "*Fuse*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/95a35f36-6914-485a-b027-c0fdc56ebf30")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/95a35f36-6914-485a-b027-c0fdc56ebf30")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12867,7 +12867,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.25)
-			(net "/Power Supply/24V_IN")
+			(net "/24V_IN")
 			(pintype "passive")
 			(uuid "3e771b09-e267-4e52-94d7-91ac108ad6d1")
 		)
@@ -12878,7 +12878,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.25)
-			(net "/Power Supply/24V_IN")
+			(net "/24V_IN")
 			(pintype "passive")
 			(uuid "9eb47e55-b302-462d-badd-2a169986a3a7")
 		)
@@ -12987,9 +12987,9 @@
 			)
 		)
 		(property ki_fp_filters "*Fuse*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/f95fe0ce-a77c-47f5-8917-43cd0da138e9")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/f95fe0ce-a77c-47f5-8917-43cd0da138e9")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13296,7 +13296,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.25)
-			(net "/Power Supply/5V_IN")
+			(net "/5V_IN")
 			(pintype "passive")
 			(uuid "16d09931-fb1c-4b48-85f8-ef558c0c523d")
 		)
@@ -13307,7 +13307,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.25)
-			(net "/Power Supply/5V_IN")
+			(net "/5V_IN")
 			(pintype "passive")
 			(uuid "b4e40c76-50cf-45f3-a969-4cb929968a11")
 		)
@@ -13424,9 +13424,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/bc3cc1e3-ab72-4729-8c2c-ab951ffe5e1f")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/bc3cc1e3-ab72-4729-8c2c-ab951ffe5e1f")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13952,9 +13952,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/8545fdfc-fa0a-43dc-883f-90aaf12ce8b4")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/8545fdfc-fa0a-43dc-883f-90aaf12ce8b4")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14127,9 +14127,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/52066ace-5994-4d7f-ae43-3b6d330ca0d5")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/52066ace-5994-4d7f-ae43-3b6d330ca0d5")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14427,9 +14427,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/82563327-ad2c-4fe5-8c52-7f2eb1a8ae8b")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/82563327-ad2c-4fe5-8c52-7f2eb1a8ae8b")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14641,9 +14641,9 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/29461a9d-dc61-4bb8-ae59-7b3ca00b9f36")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/29461a9d-dc61-4bb8-ae59-7b3ca00b9f36")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16182,9 +16182,9 @@
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/48faebcd-d620-4283-828f-6f77e6d4f72e")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/48faebcd-d620-4283-828f-6f77e6d4f72e")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16479,9 +16479,9 @@
 			)
 		)
 		(property ki_fp_filters "SOT?223*TabPin2*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/4ba5d637-6b19-419f-8d3e-0fe754ba89a2")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/4ba5d637-6b19-419f-8d3e-0fe754ba89a2")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16776,9 +16776,9 @@
 			)
 		)
 		(property ki_fp_filters "D?DO?201AE*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/2ee05983-1a9f-4c00-8bae-542d6f1b2dec")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/2ee05983-1a9f-4c00-8bae-542d6f1b2dec")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17069,9 +17069,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/f6151de7-9381-4fcb-bf3a-74ae987d80f4")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/f6151de7-9381-4fcb-bf3a-74ae987d80f4")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17283,9 +17283,9 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/5976a3fd-8779-40c7-a5f8-9042638b7b29")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/5976a3fd-8779-40c7-a5f8-9042638b7b29")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20131,9 +20131,9 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/5ec75c95-a078-47ca-86dd-bd0e5e5210f1")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/5ec75c95-a078-47ca-86dd-bd0e5e5210f1")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21855,9 +21855,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/f1e81ec5-767f-4ee9-9830-290a1109d7dc")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/f1e81ec5-767f-4ee9-9830-290a1109d7dc")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22030,9 +22030,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/47bbfc99-4c03-4e0d-98c3-ce8f10e707a2")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/47bbfc99-4c03-4e0d-98c3-ce8f10e707a2")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22205,9 +22205,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/3dce7393-4393-4e80-8e2b-966265a7ddb3")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/3dce7393-4393-4e80-8e2b-966265a7ddb3")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22380,9 +22380,9 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/f5e44e40-009d-4a07-bd7d-06c0da6e10e0")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/f5e44e40-009d-4a07-bd7d-06c0da6e10e0")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22555,9 +22555,9 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/d4343c14-3c8b-485b-96f1-b2da05eb1f50")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/d4343c14-3c8b-485b-96f1-b2da05eb1f50")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22867,7 +22867,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Power Supply/5V_IN")
+			(net "/5V_IN")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "895096a5-570a-4501-96d1-b9802c38a621")
@@ -22878,7 +22878,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Power Supply/24V_IN")
+			(net "/24V_IN")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "3ea4c87c-c990-4dc4-ad0b-8cc746b2760d")
@@ -23697,9 +23697,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbad0ce/2227c778-338d-43ee-bbd5-f8e2fc4fdf7f")
-		(sheetname "/Power Supply/")
-		(sheetfile "power_supply.kicad_sch")
+		(path "/2227c778-338d-43ee-bbd5-f8e2fc4fdf7f")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23872,9 +23872,9 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/00000000-0000-0000-0000-00005dbd7793/f7e35472-79c7-47c7-bc54-6d3e73417fba")
-		(sheetname "/Drivers/")
-		(sheetfile "drivers.kicad_sch")
+		(path "/f7e35472-79c7-47c7-bc54-6d3e73417fba")
+		(sheetname "/")
+		(sheetfile "flipdot-brose.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -27274,7 +27274,7 @@
 		(end 197.6 50.9)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/24V_IN")
+		(net "/24V_IN")
 		(uuid "226af393-b2d5-46a8-be73-419f1d9e99a1")
 	)
 	(segment
@@ -27282,7 +27282,7 @@
 		(end 209.9 49.25)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/24V_IN")
+		(net "/24V_IN")
 		(uuid "37a30c81-9d89-4c0c-bdef-323548ba5740")
 	)
 	(segment
@@ -27290,7 +27290,7 @@
 		(end 199.4 52.7)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/24V_IN")
+		(net "/24V_IN")
 		(uuid "42063c67-53aa-465a-8dd6-ff2d2b55a2e1")
 	)
 	(segment
@@ -27298,7 +27298,7 @@
 		(end 206.45 52.7)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/24V_IN")
+		(net "/24V_IN")
 		(uuid "62c6e859-7191-41ac-8cfc-da29b7a27683")
 	)
 	(segment
@@ -27306,7 +27306,7 @@
 		(end 209.9 43.45)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/24V_IN")
+		(net "/24V_IN")
 		(uuid "6ecac0b0-9045-4c07-9408-aa44391ee97a")
 	)
 	(segment
@@ -27322,7 +27322,7 @@
 		(end 202.9 43.45)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/5V_IN")
+		(net "/5V_IN")
 		(uuid "97f5b9f0-78c8-49df-8bfb-a40ebecd9a07")
 	)
 	(segment
@@ -27330,7 +27330,7 @@
 		(end 202.51 47.09)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/5V_IN")
+		(net "/5V_IN")
 		(uuid "b0d084a0-d87e-45f0-addb-b6432f872fe6")
 	)
 	(segment
@@ -27338,7 +27338,7 @@
 		(end 202.9 46.7)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/5V_IN")
+		(net "/5V_IN")
 		(uuid "b560f86b-bbf7-4940-b638-b51be5a5771b")
 	)
 	(segment
@@ -27346,7 +27346,7 @@
 		(end 202.9 46.7)
 		(width 1.8)
 		(layer "F.Cu")
-		(net "/Power Supply/5V_IN")
+		(net "/5V_IN")
 		(uuid "dda10960-4ce9-46fd-bd5a-fc5a8b148aba")
 	)
 	(constraint
