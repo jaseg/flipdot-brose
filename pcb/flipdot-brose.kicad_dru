@@ -1,0 +1,10 @@
+(version 1)
+
+# USB-C receptacle J3 (HRO TYPE-C-31-M-12): the connector's own contacts sit
+# 0.20 mm apart, which is below the 0.25 mm clearance of the GND net class.
+# This exception applies ONLY between pads of J3 itself; it does not relax
+# any clearance to tracks, vias or other footprints. The fine-pitch contacts
+# also need the board's minimum solder-mask web lowered (see board setup).
+(rule "J3 contact-to-contact copper clearance"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J3') && B.memberOfFootprint('J3')")
+  (constraint clearance (min 0.2mm)))

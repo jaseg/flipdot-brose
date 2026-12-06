@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "USB_C")(type "KiCad")(uri "${KIPRJMOD}/USB_C.pretty")(options "")(descr "Project-local USB programming parts"))
+)

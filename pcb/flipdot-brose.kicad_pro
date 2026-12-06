@@ -236,25 +236,6 @@
         },
         {
           "marker": {
-            "error_type": "DRCET_STARVED_THERMAL",
-            "items": [
-              {
-                "value": "d5803c5c-74e3-4f3b-a462-76e8b0d8ab7a"
-              },
-              {
-                "value": "88eace12-0e1d-4356-83fe-9e21d8affb19"
-              }
-            ],
-            "layer": "BL_F_Cu",
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "206120000",
-              "y_nm": "125747500"
-            }
-          }
-        },
-        {
-          "marker": {
             "error_type": "DRCET_DANGLING_TRACK",
             "items": [
               {
@@ -821,6 +802,7 @@
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
+      "lib_part_not_released": "warning",
       "lib_symbol_issues": "warning",
       "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
@@ -1288,5 +1270,11 @@
       "version": 2
     },
     "tuning_profiles_impedance_geometric": []
+  },
+  "workspace": {
+    "backend": "",
+    "binding": "",
+    "library_sources": [],
+    "workspace_id": ""
   }
 }
