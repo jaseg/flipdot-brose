@@ -2,3 +2,4 @@ flipdot-brose-backups/
 *.lck
 .history
 *.bak
+*.kicad_prl
