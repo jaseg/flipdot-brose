@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.99.0-7058-g34d8ba7e79"
+      "Version": "10.99.0-7080-ga2823efab0"
     },
-    "CreationDate": "2026-12-07T12:40:36+01:00"
+    "CreationDate": "2026-12-08T17:46:49+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -42,26 +42,6 @@
     }
   ],
   "FilesAttributes": [
-    {
-      "Path": "flipdot-brose-F_Cu.gbr",
-      "FileFunction": "Copper,L1,Top",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "flipdot-brose-In1_Cu.gbr",
-      "FileFunction": "Copper,L2,Inr",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "flipdot-brose-In2_Cu.gbr",
-      "FileFunction": "Copper,L3,Inr",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "flipdot-brose-B_Cu.gbr",
-      "FileFunction": "Copper,L4,Bot",
-      "FilePolarity": "Positive"
-    },
     {
       "Path": "flipdot-brose-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",

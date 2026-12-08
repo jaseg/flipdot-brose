@@ -119,6 +119,24 @@
             "label": "Digikey",
             "name": "Digikey",
             "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Notes",
+            "name": "Notes",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "MPN",
+            "name": "MPN",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturer",
+            "name": "Manufacturer",
+            "show": false
           }
         ],
         "filter_scope": "reference",
@@ -206,31 +224,20 @@
       "drc_exclusions": [
         {
           "marker": {
-            "error_type": "DRCET_ALLOWED_ITEMS",
+            "error_type": "DRCET_STARVED_THERMAL",
             "items": [
               {
-                "value": "6316914c-5242-436c-b884-e462d088870b"
-              }
-            ],
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "192840000",
-              "y_nm": "63020000"
-            }
-          }
-        },
-        {
-          "marker": {
-            "error_type": "DRCET_ALLOWED_ITEMS",
-            "items": [
+                "value": "d5803c5c-74e3-4f3b-a462-76e8b0d8ab7a"
+              },
               {
-                "value": "cf98844d-6610-4b84-a7fe-d2971c97cac0"
+                "value": "0c9ccad9-d5b8-48e5-8a79-d2ae8a1e5b5e"
               }
             ],
+            "layer": "BL_B_Cu",
             "marker_type": "MT_DRC",
             "position": {
-              "x_nm": "192840000",
-              "y_nm": "63020000"
+              "x_nm": "213125000",
+              "y_nm": "111595000"
             }
           }
         },
@@ -246,6 +253,42 @@
             "position": {
               "x_nm": "224050000",
               "y_nm": "79700000"
+            }
+          }
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "items": [
+              {
+                "value": "a37c0116-bb0c-4e63-89de-5704cf0ae3d9"
+              },
+              {
+                "value": "ae40f34b-da72-4b34-be95-f3450fe77de3"
+              }
+            ],
+            "marker_type": "MT_DRC",
+            "position": {
+              "x_nm": "186855000",
+              "y_nm": "109695000"
+            }
+          }
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "items": [
+              {
+                "value": "a37c0116-bb0c-4e63-89de-5704cf0ae3d9"
+              },
+              {
+                "value": "c4de95d7-346f-47a5-bf9e-e2ed5529aa93"
+              }
+            ],
+            "marker_type": "MT_DRC",
+            "position": {
+              "x_nm": "186855000",
+              "y_nm": "106195000"
             }
           }
         },
@@ -1255,7 +1298,7 @@
         "uuid": "7be66d31-46ce-496f-9b6c-8054efe826d0"
       }
     ],
-    "used_designators": "#PWR1-4,#PWR103,#PWR107-114,#PWR119-123,#PWR126-127,#PWR131-176,#SYM1-6,C4-23,C101-108,D1,D3-6,F4-7,H1-4,J3-6,Q1,R12-30,U1-4,U17-28",
+    "used_designators": "#PWR1-4,#PWR103,#PWR107-114,#PWR119-123,#PWR126-127,#PWR131-177,#SYM1-6,C4-23,C25,C101-108,D1,D3-6,F4-7,H1-4,J3-6,Q1,R12-30,U1-4,U17-28",
     "variants": []
   },
   "sheets": [
