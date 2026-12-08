@@ -8,7 +8,7 @@
 "D2,D3","2","SS34","","","","","","Diode_SMD:D_SMA","~","C8678"
 "D4","1","PSM712-LF-T7","","","","","","Package_TO_SOT_SMD:SOT-23","http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf","C32677"
 "F4,F5","2","Fuse","","","","","","Fuse:Fuseholder_Clip-5x20mm_Littelfuse_520_Inline_P20.50x5.80mm_D1.30mm_Horizontal","","C142924"
-"J1","1","Conn_02x30_Odd_Even","","","","","","Connector_IDC:IDC-Header_2x30_P2.54mm_Vertical_Lock","~","C2881773"
+"J1","1","Conn_02x30_Odd_Even","DNP","","","","","Connector_IDC:IDC-Header_2x30_P2.54mm_Vertical_Lock","~","C2881773"
 "J2","1","JST S3B XH 2.5 RA","","","","","","Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal","~","C163036"
 "J3","1","TYPE-C-31-M-12","","","","","","Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12","https://www.usb.org/sites/default/files/documents/usb_type-c.zip","C165948"
 "J4","1","extension","","","","","","Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical","",""

@@ -22911,7 +22911,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "00000000-0000-0000-0000-00005ddb9837")
 		(property "Reference" "J1"
 			(at 642.62 151.9682 0)
@@ -24487,7 +24487,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "194ab2ad-6be2-4c7f-9594-f51515bbd9a3")
-		(property "Reference" "#SYM1"
+		(property "Reference" "SYM1"
 			(at 124.46 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -24556,7 +24556,7 @@
 		(instances
 			(project "flipdot-brose"
 				(path "/7be66d31-46ce-496f-9b6c-8054efe826d0"
-					(reference "#SYM1")
+					(reference "SYM1")
 					(unit 1)
 				)
 			)
@@ -24725,7 +24725,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "1e916601-0794-43d5-8766-6a807037c1ea")
-		(property "Reference" "#SYM2"
+		(property "Reference" "SYM2"
 			(at 171.45 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -24780,7 +24780,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C142705 "
+		(property "LCSC" "C142705"
 			(at 171.45 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -24794,7 +24794,7 @@
 		(instances
 			(project "flipdot-brose"
 				(path "/7be66d31-46ce-496f-9b6c-8054efe826d0"
-					(reference "#SYM2")
+					(reference "SYM2")
 					(unit 1)
 				)
 			)
@@ -30004,7 +30004,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "a2f94b63-b478-4696-be50-c2e71f3f3843")
-		(property "Reference" "#SYM3"
+		(property "Reference" "SYM3"
 			(at 176.53 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -30073,7 +30073,7 @@
 		(instances
 			(project "flipdot-brose"
 				(path "/7be66d31-46ce-496f-9b6c-8054efe826d0"
-					(reference "#SYM3")
+					(reference "SYM3")
 					(unit 1)
 				)
 			)
