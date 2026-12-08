@@ -261,42 +261,6 @@
             "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
             "items": [
               {
-                "value": "a37c0116-bb0c-4e63-89de-5704cf0ae3d9"
-              },
-              {
-                "value": "ae40f34b-da72-4b34-be95-f3450fe77de3"
-              }
-            ],
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "186855000",
-              "y_nm": "109695000"
-            }
-          }
-        },
-        {
-          "marker": {
-            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
-            "items": [
-              {
-                "value": "a37c0116-bb0c-4e63-89de-5704cf0ae3d9"
-              },
-              {
-                "value": "c4de95d7-346f-47a5-bf9e-e2ed5529aa93"
-              }
-            ],
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "186855000",
-              "y_nm": "106195000"
-            }
-          }
-        },
-        {
-          "marker": {
-            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
-            "items": [
-              {
                 "value": "15fd1ab4-512e-4863-9ddd-4c58e8319d74"
               },
               {

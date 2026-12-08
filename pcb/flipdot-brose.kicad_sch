@@ -25798,7 +25798,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USB_C:TS-1187A-B-A-B"
+		(property "Footprint" "footprints:TS-1187A-B-A-B"
 			(at 292.1 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -32977,7 +32977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USB_C:TS-1187A-B-A-B"
+		(property "Footprint" "footprints:TS-1187A-B-A-B"
 			(at 304.8 251.46 0)
 			(hide yes)
 			(show_name no)
